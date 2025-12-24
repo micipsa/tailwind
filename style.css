@@ -1,0 +1,33 @@
+.product-card {
+  transition: transform 0.2s ease-in-out;
+}
+/* header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+} */
+/* Small devices */
+@media (max-width: 640px) {
+  header h1 {
+    font-size: 1.1rem;
+  }
+
+  .product-card {
+    text-align: center;
+  }
+}
+
+/* Medium devices */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .product-card:hover {
+    transform: scale(1.03);
+  }
+}
+
+/* Large devices */
+@media (min-width: 1025px) {
+  .product-card:hover {
+    transform: scale(1.05);
+  }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suncraft store</title>
+
+  <!-- Tailwind CSS CDN call-->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- css call -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- HEADER  -->
+  <header class="bg-white shadow">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <img id="logo" src="logo.png" alt="Logo" class="w-24">
+
+
+      <!-- Navigation menu -->
+      <nav>
+        <ul class="flex space-x-4">
+          <li><a href="#home" class="hover:text-blue-600">Home</a></li>
+          <li><a href="#products" class="hover:text-blue-600">Products</a></li>
+          <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO section -->
+  <section id="home" class="bg-blue-600 text-white py-16 text-center">
+    <h2 class="text-3xl font-bold mb-4">Bienvenue sur Suncraft Store</h2>
+    <p class="max-w-xl mx-auto">
+      Découvrez de grandes qualités pour des petits prix
+    </p>
+  </section>
+
+  <!-- PRODUCT SECTION  -->
+  <section id="products" class="max-w-7xl mx-auto px-4 py-16">
+    <h2 class="text-2xl font-bold text-center mb-10">Nos produits</h2>
+
+    <!-- Product grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-lg shadow p-4 flex flex-col">
+        <img src="clavier.jpeg" alt="Product 1" class="w-full h-48 object-cover mb-4 rounded">
+        <h3 class="font-semibold text-lg">clavier mécanique gamer</h3>
+        <p class="text-sm text-gray-600 flex-grow">
+          un clavier mécanique haut de gamme, touchez la perfection
+        </p>
+        <button class="mt-4 bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+          commandez-le !!
+        </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-lg shadow p-4 flex flex-col">
+        <img src="/casque.jpeg" alt="Product 2" class="w-full h-48 object-cover mb-4 rounded">
+        <h3 class="font-semibold text-lg">Casque gaming</h3>
+        <p class="text-sm text-gray-600 flex-grow">
+          un casque gaming haut de gamme, sentez l'immersion vous envahir
+        </p>
+        <button class="mt-4 bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+          commandez-le !!
+        </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-lg shadow p-4 flex flex-col">
+        <img src="manettexbox.jpg" alt="Product 3" class="w-full h-48 object-cover mb-4 rounded">
+        <h3 class="font-semibold text-lg">Manette xbox élite</h3>
+        <p class="text-sm text-gray-600 flex-grow">
+          une manette de gamer d'élite pour xbox compatible avec Pc et Mac
+        </p>
+        <button class="mt-4 bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+          commandez-le !!
+        </button>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-lg shadow p-4 flex flex-col">
+        <img src="manetteps5.avif" alt="Product 4" class="w-full h-48 object-cover mb-4 rounded">
+        <h3 class="font-semibold text-lg">manette ps5</h3>
+        <p class="text-sm text-gray-600 flex-grow">
+          rejoignez l'élite, avec cette manette edge pour PS5
+        </p>
+        <button class="mt-4 bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+          commandez-le !!
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!--  FOOTER-->
+  <footer id="contact" class="bg-gray-800 text-white py-6">
+    <div class="text-center text-sm">
+      © 2025 Suncraft Store. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+
+</html>
